@@ -213,7 +213,6 @@
             funded-at: current-tx
         }
     )
-    
     ;; Check if funding goal is reached
     (if (>= new-funding (get funding-goal project))
         (map-set projects 
