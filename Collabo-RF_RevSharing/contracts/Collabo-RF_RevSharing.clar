@@ -310,7 +310,6 @@
     (ok true))
 )
 ;; Additional helper functions for better project management
-
 (define-public (update-collaborator-percentage (project-id uint) (collaborator principal) (new-percentage uint))
     (let (
         (project (unwrap! (get-project project-id) err-not-found))
