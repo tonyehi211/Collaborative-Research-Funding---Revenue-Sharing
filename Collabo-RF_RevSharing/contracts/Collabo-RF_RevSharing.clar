@@ -92,7 +92,6 @@
 (define-read-only (get-transaction-counter)
     (var-get transaction-counter)
 )
-
 ;; Helper function to get claimed amount for a user in a project
 (define-read-only (get-claimed-amount (project-id uint) (user principal))
     (match (map-get? revenue-claims { project-id: project-id, user: user })
